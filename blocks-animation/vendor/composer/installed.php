@@ -1,8 +1,8 @@
 <?php return array(
     'root' => array(
         'name' => 'codeinwp/blocks-animation',
-        'pretty_version' => '3.2.14',
-        'version' => '3.2.14.0',
+        'pretty_version' => '3.2.15',
+        'version' => '3.2.15.0',
         'reference' => null,
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
@@ -11,8 +11,8 @@
     ),
     'versions' => array(
         'codeinwp/blocks-animation' => array(
-            'pretty_version' => '3.2.14',
-            'version' => '3.2.14.0',
+            'pretty_version' => '3.2.15',
+            'version' => '3.2.15.0',
             'reference' => null,
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'codeinwp/themeisle-sdk' => array(
-            'pretty_version' => '3.3.74',
-            'version' => '3.3.74.0',
-            'reference' => '3131818293a5c08105d443fa7c476cfe339b0299',
+            'pretty_version' => '3.3.75',
+            'version' => '3.3.75.0',
+            'reference' => '25ea99dc36653a869544d0cd2174bb1a9e1fb5d4',
             'type' => 'library',
             'install_path' => __DIR__ . '/../codeinwp/themeisle-sdk',
             'aliases' => array(),
